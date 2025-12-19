@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987255303282",
+    "project_id": "my-board-app-fd57b",
+    "storage_bucket": "my-board-app-fd57b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987255303282:android:251c1450623c9a506526eb",
+        "android_client_info": {
+          "package_name": "com.example.anonymous_board"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLUBX69sIN4b1AQkpQlSJe057uUudL0zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
